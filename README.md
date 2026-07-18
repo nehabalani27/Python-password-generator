@@ -26,24 +26,6 @@ exception handling, and the use of built-in modules.
 - string module
 
 
-## 📸 Sample Output
-
-
-Enter password length: 12
-
-Select character types:
-Include Uppercase Letters? (y/n): y
-Include Lowercase Letters? (y/n): y
-Include Numbers? (y/n): y
-Include Special Characters? (y/n): y
-
-==================================================
-Generated Password:
-A@7kLp#2Q!z9
-==================================================
-
-
-
 
 ## 🎯 Learning Outcomes
 
@@ -56,7 +38,6 @@ Through this project, I practiced:
 - Random password generation
 - Using Python built-in modules (random and string)
 
----
 
 
 
